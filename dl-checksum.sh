@@ -59,4 +59,6 @@ dlver () {
     dl "$ver" windows arm64 .exe
 }
 
-dlver "${1:-v1.37.3}"
+for v in "${@:-v1.37.4}"; do
+    dlver "$v"
+done
