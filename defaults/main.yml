@@ -1,5 +1,5 @@
 ---
-kubectl_ver: v1.37.4
+kubectl_ver: v1.38.0
 kubectl_arch_map:
   aarch64: arm64
   aarch32: arm
@@ -4414,3 +4414,25 @@ kubectl_checksums:
       amd64: sha256:f167b827e2592ab050128d6d73c6d369fad6e6092b89c27ef1c48b923688acee
       # https://dl.k8s.io/release/v1.37.4/bin/windows/arm64/kubectl.exe
       arm64: sha256:70169e0334a33371bd9581b30ccbc74fb74c862154c8695a3db13256c1608d17
+  v1.38.0:
+    linux:
+      # https://dl.k8s.io/release/v1.38.0/bin/linux/amd64/kubectl
+      amd64: sha256:1926169e7cc6b4db41157ea544fb523ef2bf610602d2685839e5628fea9c6cdd
+      # https://dl.k8s.io/release/v1.38.0/bin/linux/arm/kubectl
+      arm: sha256:6553451fc0cc40e0368d75c70042f8349965aba1d165705578bab20e475c5c53
+      # https://dl.k8s.io/release/v1.38.0/bin/linux/arm64/kubectl
+      arm64: sha256:221b7e17e75568a6b65f8c73e8c2db5392784c0083328b83e9c80e603817eee0
+      # https://dl.k8s.io/release/v1.38.0/bin/linux/s390x/kubectl
+      s390x: sha256:072a6c67a64b86fe3a3fd5f08dffd232a9faa86ec8133583a59f997404fe25b1
+      # https://dl.k8s.io/release/v1.38.0/bin/linux/ppc64le/kubectl
+      ppc64le: sha256:7a79181f8162344b67eb4286bf33a2271c61100697d9ba9ec990be333e47eb6c
+    darwin:
+      # https://dl.k8s.io/release/v1.38.0/bin/darwin/amd64/kubectl
+      amd64: sha256:6794699814a5bb1f461b8ce06b6c4edde128273810d683032be8a2a752496f68
+      # https://dl.k8s.io/release/v1.38.0/bin/darwin/arm64/kubectl
+      arm64: sha256:6a684d35df8804a63611144380b918cbcc0874a316f0c41917fbb1c167b2b978
+    windows:
+      # https://dl.k8s.io/release/v1.38.0/bin/windows/amd64/kubectl.exe
+      amd64: sha256:c3e0e4e867cb37aa0e84cb40d7a371701381d9d456798d5fa723dc3b440fbd63
+      # https://dl.k8s.io/release/v1.38.0/bin/windows/arm64/kubectl.exe
+      arm64: sha256:506ecf235394f623acaa617ca7fdde68c1b51ae6030fcbd61b149ec1ea57524f
